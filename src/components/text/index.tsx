@@ -1,10 +1,10 @@
 import type { VariantProps } from 'class-variance-authority'
-import { createElement, type JSX } from 'react'
+import { createElement, type JSX, type ReactNode } from 'react'
 import { textVariants } from './text-variants'
 
 interface TextProps extends VariantProps<typeof textVariants> {
   as?: keyof JSX.IntrinsicElements
-  children: string
+  children: ReactNode
   className?: string
 }
 

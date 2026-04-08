@@ -1,4 +1,5 @@
-import { Text } from './assets/components/text'
+import { Button } from './components/button'
+import { Text } from './components/text'
 
 export function App() {
   return (
@@ -8,6 +9,9 @@ export function App() {
         <Text kind="title" size="lg">
           Texto
         </Text>
+      </div>
+      <div className="flex gap-2">
+        <Button>Adicionar</Button>
       </div>
     </div>
   )
